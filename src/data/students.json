@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav",
+    "branch": "Computer Science",
+    "teach": ["Java", "HTML", "CSS"],
+    "learn": ["React", "Python"]
+  },
+  {
+    "id": 2,
+    "name": "Ananya",
+    "branch": "Information Technology",
+    "teach": ["React", "JavaScript"],
+    "learn": ["Java", "SQL"]
+  },
+  {
+    "id": 3,
+    "name": "Rohan",
+    "branch": "Computer Science",
+    "teach": ["Python", "SQL"],
+    "learn": ["React", "JavaScript"]
+  },
+  {
+    "id": 4,
+    "name": "Meera",
+    "branch": "Electronics",
+    "teach": ["UI Design", "Figma"],
+    "learn": ["HTML", "CSS"]
+  }
+]
